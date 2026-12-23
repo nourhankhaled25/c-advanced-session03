@@ -1,0 +1,16 @@
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.exe
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.deps.json
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.runtimeconfig.json
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.runtimeconfig.dev.json
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.dll
+C:\Users\nour\source\repos\advance_session3\advance_session3\bin\Debug\net10.0\advance_session3.pdb
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.AssemblyInfoInputs.cache
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.AssemblyInfo.cs
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.csproj.CoreCompileInputs.cache
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.dll
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\refint\advance_session3.dll
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.pdb
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_session3.genruntimeconfig.cache
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\ref\advance_session3.dll
+C:\Users\nour\source\repos\advance_session3\advance_session3\obj\Debug\net10.0\advance_.63DA02DE.Up2Date
